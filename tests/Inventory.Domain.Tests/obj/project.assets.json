@@ -1219,15 +1219,14 @@
     },
     "SharedKernel/1.0.0": {
       "type": "project",
-      "path": "../../src/SharedKernel/SharedKernel.csproj",
-      "msbuildProject": "../../src/SharedKernel/SharedKernel.csproj"
+      "path": "../../src/SharedKernel/SharedKernel/SharedKernel.csproj",
+      "msbuildProject": "../../src/SharedKernel/SharedKernel/SharedKernel.csproj"
     }
   },
   "projectFileDependencyGroups": {
     "net10.0": [
       "Inventory.Domain >= 1.0.0",
       "Microsoft.NET.Test.Sdk >= 17.11.1",
-      "SharedKernel >= 1.0.0",
       "xunit >= 2.9.2",
       "xunit.runner.visualstudio >= 2.8.2"
     ]
@@ -1262,9 +1261,6 @@
           "projectReferences": {
             "D:\\flutter_projects\\InventoryManagement\\src\\Modules\\Inventory\\Inventory.Domain\\Inventory.Domain.csproj": {
               "projectPath": "D:\\flutter_projects\\InventoryManagement\\src\\Modules\\Inventory\\Inventory.Domain\\Inventory.Domain.csproj"
-            },
-            "D:\\flutter_projects\\InventoryManagement\\src\\SharedKernel\\SharedKernel.csproj": {
-              "projectPath": "D:\\flutter_projects\\InventoryManagement\\src\\SharedKernel\\SharedKernel.csproj"
             }
           }
         }

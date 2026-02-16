@@ -1,0 +1,16 @@
+D:\flutter_projects\InventoryManagement\src\SharedKernel\SharedKernel.Infrastructure\bin\Debug\net10.0\SharedKernel.Infrastructure.deps.json
+D:\flutter_projects\InventoryManagement\src\SharedKernel\SharedKernel.Infrastructure\bin\Debug\net10.0\SharedKernel.Infrastructure.dll
+D:\flutter_projects\InventoryManagement\src\SharedKernel\SharedKernel.Infrastructure\bin\Debug\net10.0\SharedKernel.Infrastructure.pdb
+D:\flutter_projects\InventoryManagement\src\SharedKernel\SharedKernel.Infrastructure\bin\Debug\net10.0\SharedKernel.dll
+D:\flutter_projects\InventoryManagement\src\SharedKernel\SharedKernel.Infrastructure\bin\Debug\net10.0\SharedKernel.pdb
+D:\flutter_projects\InventoryManagement\src\SharedKernel\SharedKernel.Infrastructure\obj\Debug\net10.0\SharedKernel.Infrastructure.csproj.AssemblyReference.cache
+D:\flutter_projects\InventoryManagement\src\SharedKernel\SharedKernel.Infrastructure\obj\Debug\net10.0\SharedKernel.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+D:\flutter_projects\InventoryManagement\src\SharedKernel\SharedKernel.Infrastructure\obj\Debug\net10.0\SharedKernel.Infrastructure.AssemblyInfoInputs.cache
+D:\flutter_projects\InventoryManagement\src\SharedKernel\SharedKernel.Infrastructure\obj\Debug\net10.0\SharedKernel.Infrastructure.AssemblyInfo.cs
+D:\flutter_projects\InventoryManagement\src\SharedKernel\SharedKernel.Infrastructure\obj\Debug\net10.0\SharedKernel.Infrastructure.csproj.CoreCompileInputs.cache
+D:\flutter_projects\InventoryManagement\src\SharedKernel\SharedKernel.Infrastructure\obj\Debug\net10.0\SharedKernel.Infrastructure.sourcelink.json
+D:\flutter_projects\InventoryManagement\src\SharedKernel\SharedKernel.Infrastructure\obj\Debug\net10.0\SharedKe.6FB84EA5.Up2Date
+D:\flutter_projects\InventoryManagement\src\SharedKernel\SharedKernel.Infrastructure\obj\Debug\net10.0\SharedKernel.Infrastructure.dll
+D:\flutter_projects\InventoryManagement\src\SharedKernel\SharedKernel.Infrastructure\obj\Debug\net10.0\refint\SharedKernel.Infrastructure.dll
+D:\flutter_projects\InventoryManagement\src\SharedKernel\SharedKernel.Infrastructure\obj\Debug\net10.0\SharedKernel.Infrastructure.pdb
+D:\flutter_projects\InventoryManagement\src\SharedKernel\SharedKernel.Infrastructure\obj\Debug\net10.0\ref\SharedKernel.Infrastructure.dll

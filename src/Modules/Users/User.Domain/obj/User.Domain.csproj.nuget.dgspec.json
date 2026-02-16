@@ -29,8 +29,8 @@
           "net10.0": {
             "targetAlias": "net10.0",
             "projectReferences": {
-              "D:\\flutter_projects\\InventoryManagement\\src\\SharedKernel\\SharedKernel.csproj": {
-                "projectPath": "D:\\flutter_projects\\InventoryManagement\\src\\SharedKernel\\SharedKernel.csproj"
+              "D:\\flutter_projects\\InventoryManagement\\src\\SharedKernel\\SharedKernel\\SharedKernel.csproj": {
+                "projectPath": "D:\\flutter_projects\\InventoryManagement\\src\\SharedKernel\\SharedKernel\\SharedKernel.csproj"
               }
             }
           }
@@ -54,6 +54,10 @@
             "MediatR": {
               "target": "Package",
               "version": "[14.0.0, )"
+            },
+            "Microsoft.Extensions.Options": {
+              "target": "Package",
+              "version": "[10.0.0, )"
             }
           },
           "imports": [
@@ -350,14 +354,14 @@
         }
       }
     },
-    "D:\\flutter_projects\\InventoryManagement\\src\\SharedKernel\\SharedKernel.csproj": {
+    "D:\\flutter_projects\\InventoryManagement\\src\\SharedKernel\\SharedKernel\\SharedKernel.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\flutter_projects\\InventoryManagement\\src\\SharedKernel\\SharedKernel.csproj",
+        "projectUniqueName": "D:\\flutter_projects\\InventoryManagement\\src\\SharedKernel\\SharedKernel\\SharedKernel.csproj",
         "projectName": "SharedKernel",
-        "projectPath": "D:\\flutter_projects\\InventoryManagement\\src\\SharedKernel\\SharedKernel.csproj",
+        "projectPath": "D:\\flutter_projects\\InventoryManagement\\src\\SharedKernel\\SharedKernel\\SharedKernel.csproj",
         "packagesPath": "C:\\Users\\MC\\.nuget\\packages\\",
-        "outputPath": "D:\\flutter_projects\\InventoryManagement\\src\\SharedKernel\\obj\\",
+        "outputPath": "D:\\flutter_projects\\InventoryManagement\\src\\SharedKernel\\SharedKernel\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\MC\\AppData\\Roaming\\NuGet\\NuGet.Config",
