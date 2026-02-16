@@ -1,7 +1,7 @@
 using FluentValidation;
 using MediatR;
 using Users.Application.DTOs;
-using Users.Domain.Common.Results;
+using SharedKernel.Common.Results;
 
 namespace Users.Application.Commands;
 

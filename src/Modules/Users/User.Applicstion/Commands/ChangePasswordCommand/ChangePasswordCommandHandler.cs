@@ -1,6 +1,6 @@
 using MediatR;
 using Users.Application.Common.Interfaces;
-using Users.Domain.Common.Results;
+using SharedKernel.Common.Results;
 
 namespace Users.Application.Commands;
 

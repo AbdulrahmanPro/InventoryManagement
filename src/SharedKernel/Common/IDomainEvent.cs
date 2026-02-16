@@ -1,6 +1,6 @@
 using MediatR;
 
-namespace Users.Domain.Common;
+namespace SharedKernel.Common;
 
 public interface IDomainEvent : INotification
 {

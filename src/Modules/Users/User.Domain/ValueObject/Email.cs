@@ -1,4 +1,4 @@
-using Users.Domain.Common;
+using SharedKernel.Common;
 namespace Users.Domain.ValueObjects;
 
 public class Email : ValueObject

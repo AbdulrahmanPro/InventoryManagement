@@ -1,4 +1,4 @@
-namespace Users.Domain.Common.Results.Abstractions;
+namespace SharedKernel.Common.Results.Abstractions;
 
 public interface IResult
 {

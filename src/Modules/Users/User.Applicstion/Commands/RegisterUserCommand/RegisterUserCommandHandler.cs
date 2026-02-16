@@ -1,11 +1,11 @@
 using Users.Domain.Entities;
-
 using MediatR;
-using Users.Application.Commands;
 using Users.Application.Common.Interfaces;
 using Users.Application.DTOs;
-using Users.Domain.Common.Results;
+using SharedKernel.Common.Results;
 using Users.Application.Mapper;
+
+
 namespace Users.Application.Commands;
 
 public class RegisterUserCommandHandler : IRequestHandler<RegisterUserCommand, Result<UserDto>>

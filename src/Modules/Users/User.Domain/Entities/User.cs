@@ -1,5 +1,5 @@
-using Users.Domain.Common;
-using Users.Domain.Common.Results;
+using SharedKernel.Common;
+using SharedKernel.Common.Results;
 using Users.Domain.Events;
 
 namespace Users.Domain.Entities;

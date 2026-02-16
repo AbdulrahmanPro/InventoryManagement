@@ -1,6 +1,6 @@
 using Microsoft.EntityFrameworkCore;
 using Users.Application.Common.Interfaces;
-using Users.Domain.Common.Results;
+using SharedKernel.Common.Results;
 using Users.Domain.Entities;
 using Users.Infrastructure.Persistence;
 

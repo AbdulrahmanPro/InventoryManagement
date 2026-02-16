@@ -12,6 +12,7 @@
           "Microsoft.EntityFrameworkCore": "10.0.3",
           "Microsoft.EntityFrameworkCore.Design": "10.0.3",
           "Microsoft.EntityFrameworkCore.SqlServer": "10.0.3",
+          "SharedKernel": "1.0.0",
           "User.Application": "1.0.0",
           "User.Domain": "1.0.0"
         },

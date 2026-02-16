@@ -1,6 +1,6 @@
-namespace Users.Domain.Common;
+namespace SharedKernel.Common;
 
-public abstract class AuditableEntity : Users.Domain.Common.BaseEntity
+public abstract class AuditableEntity : SharedKernel.Common.BaseEntity
 {
     protected AuditableEntity()
     { }

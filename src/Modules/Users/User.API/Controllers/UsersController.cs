@@ -5,7 +5,7 @@ using Users.API.Request;
 using Users.Application.Commands;
 using Users.Application.DTOs;
 using Users.Application.Queries;
-using Users.Domain.Common.Results;
+using SharedKernel.Common.Results;
 
 
 namespace Users.API.Controllers;

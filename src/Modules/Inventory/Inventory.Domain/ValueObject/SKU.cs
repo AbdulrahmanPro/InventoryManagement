@@ -1,3 +1,5 @@
+using SharedKernel.Common;
+
 namespace Inventory.Domain.ValueObjects;
 
 public sealed class SKU : ValueObject

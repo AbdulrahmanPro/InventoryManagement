@@ -3,8 +3,7 @@ using MediatR;
 using Users.Application.Common.Interfaces;
 using Users.Application.DTOs;
 using Users.Application.Mapper;
-using Users.Domain.Common.Results;
-
+using SharedKernel.Common.Results;
 namespace Users.Application.Queries;
 
 public record GetUserByIdQuery(Guid UserId) : IRequest<Result<UserDto>>

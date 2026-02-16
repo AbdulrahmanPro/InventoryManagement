@@ -88,11 +88,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "D:\\flutter_projects\\InventoryManagement\\src\\Modules\\Inventory\\Inventory.API\\Inventory.API.csproj",
+      "projectUniqueName": "d:\\flutter_projects\\InventoryManagement\\src\\Modules\\Inventory\\Inventory.API\\Inventory.API.csproj",
       "projectName": "Inventory.API",
-      "projectPath": "D:\\flutter_projects\\InventoryManagement\\src\\Modules\\Inventory\\Inventory.API\\Inventory.API.csproj",
+      "projectPath": "d:\\flutter_projects\\InventoryManagement\\src\\Modules\\Inventory\\Inventory.API\\Inventory.API.csproj",
       "packagesPath": "C:\\Users\\MC\\.nuget\\packages\\",
-      "outputPath": "D:\\flutter_projects\\InventoryManagement\\src\\Modules\\Inventory\\Inventory.API\\obj\\",
+      "outputPath": "d:\\flutter_projects\\InventoryManagement\\src\\Modules\\Inventory\\Inventory.API\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\MC\\AppData\\Roaming\\NuGet\\NuGet.Config",
@@ -569,13 +569,5 @@
         }
       }
     }
-  },
-  "logs": [
-    {
-      "code": "NU1900",
-      "level": "Warning",
-      "warningLevel": 1,
-      "message": "Error occurred while getting package vulnerability data: Unable to load the service index for source https://api.nuget.org/v3/index.json."
-    }
-  ]
+  }
 }

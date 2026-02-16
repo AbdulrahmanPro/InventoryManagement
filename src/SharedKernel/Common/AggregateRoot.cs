@@ -1,4 +1,4 @@
-namespace Users.Domain.Common;
+namespace SharedKernel.Common;
 
 public abstract class AggregateRoot : AuditableEntity
 {

@@ -741,6 +741,9 @@
               },
               "D:\\flutter_projects\\InventoryManagement\\src\\Modules\\Users\\User.Domain\\User.Domain.csproj": {
                 "projectPath": "D:\\flutter_projects\\InventoryManagement\\src\\Modules\\Users\\User.Domain\\User.Domain.csproj"
+              },
+              "D:\\flutter_projects\\InventoryManagement\\src\\SharedKernel\\SharedKernel.csproj": {
+                "projectPath": "D:\\flutter_projects\\InventoryManagement\\src\\SharedKernel\\SharedKernel.csproj"
               }
             }
           }

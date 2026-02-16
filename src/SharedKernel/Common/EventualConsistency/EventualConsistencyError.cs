@@ -1,6 +1,6 @@
-using Users.Domain.Common.Results;
+using SharedKernel.Common.Results;
 
-namespace Users.Domain.Common.EventualConsistency;
+namespace SharedKernel.Common.EventualConsistency;
 
 public static class EventualConsistencyError
 {

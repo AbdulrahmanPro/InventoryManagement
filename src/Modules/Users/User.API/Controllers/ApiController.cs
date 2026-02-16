@@ -1,8 +1,7 @@
 
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.AspNetCore.Mvc.ModelBinding;
-using Users.Domain.Common.Results;
-
+using SharedKernel.Common.Results;
 namespace AlatrafClinic.Api.Controllers;
 
 [ApiController]

@@ -1,6 +1,6 @@
 
-using Users.Domain.Common;
-using Users.Domain.Common.Results;
+using SharedKernel.Common;
+using SharedKernel.Common.Results;
 
 public static class UserError
 {

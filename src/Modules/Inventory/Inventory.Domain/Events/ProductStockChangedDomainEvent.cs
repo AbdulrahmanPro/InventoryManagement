@@ -1,5 +1,5 @@
 using Inventory.Domain.Enums;
-using Users.Domain.Common;
+using SharedKernel.Common;
 
 namespace Inventory.Domain.Events;
 

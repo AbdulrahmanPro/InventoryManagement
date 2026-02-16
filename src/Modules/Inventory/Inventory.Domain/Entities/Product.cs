@@ -1,6 +1,8 @@
 using Inventory.Domain.Enums;
 using Inventory.Domain.Events;
 using Inventory.Domain.ValueObjects;
+using SharedKernel.Common;
+using SharedKernel.Common.Results;
 
 namespace Inventory.Domain.Entities;
 

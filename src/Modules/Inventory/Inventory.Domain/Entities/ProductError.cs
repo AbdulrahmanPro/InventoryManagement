@@ -1,4 +1,6 @@
-using Users.Domain.Common.Results;
+using SharedKernel.Common.Results;
+
+namespace Inventory.Domain.Entities;
 
 public static class ProductError
 {

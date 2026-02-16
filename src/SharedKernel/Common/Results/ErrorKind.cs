@@ -1,4 +1,4 @@
-namespace Users.Domain.Common.Results;
+namespace SharedKernel.Common.Results;
 
 public enum ErrorKind
 {

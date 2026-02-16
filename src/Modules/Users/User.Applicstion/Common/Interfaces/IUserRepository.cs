@@ -1,4 +1,4 @@
-using Users.Domain.Common.Results;
+using SharedKernel.Common.Results;
 using Users.Domain.Entities;
 
 namespace Users.Application.Common.Interfaces;

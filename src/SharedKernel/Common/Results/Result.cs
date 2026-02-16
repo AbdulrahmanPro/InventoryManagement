@@ -1,9 +1,9 @@
 using System.ComponentModel;
 using System.Text.Json.Serialization;
 
-using Users.Domain.Common.Results.Abstractions;
+using SharedKernel.Common.Results.Abstractions;
 
-namespace Users.Domain.Common.Results;
+namespace SharedKernel.Common.Results;
 
 public static class ResultStatus
 {
