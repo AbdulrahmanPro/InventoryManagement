@@ -29,8 +29,8 @@
           "net10.0": {
             "targetAlias": "net10.0",
             "projectReferences": {
-              "D:\\flutter_projects\\InventoryManagement\\src\\SharedKernel\\SharedKernel.csproj": {
-                "projectPath": "D:\\flutter_projects\\InventoryManagement\\src\\SharedKernel\\SharedKernel.csproj"
+              "D:\\flutter_projects\\InventoryManagement\\src\\SharedKernel\\SharedKernel\\SharedKernel.csproj": {
+                "projectPath": "D:\\flutter_projects\\InventoryManagement\\src\\SharedKernel\\SharedKernel\\SharedKernel.csproj"
               }
             }
           }
@@ -344,14 +344,14 @@
         }
       }
     },
-    "D:\\flutter_projects\\InventoryManagement\\src\\SharedKernel\\SharedKernel.csproj": {
+    "D:\\flutter_projects\\InventoryManagement\\src\\SharedKernel\\SharedKernel\\SharedKernel.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\flutter_projects\\InventoryManagement\\src\\SharedKernel\\SharedKernel.csproj",
+        "projectUniqueName": "D:\\flutter_projects\\InventoryManagement\\src\\SharedKernel\\SharedKernel\\SharedKernel.csproj",
         "projectName": "SharedKernel",
-        "projectPath": "D:\\flutter_projects\\InventoryManagement\\src\\SharedKernel\\SharedKernel.csproj",
+        "projectPath": "D:\\flutter_projects\\InventoryManagement\\src\\SharedKernel\\SharedKernel\\SharedKernel.csproj",
         "packagesPath": "C:\\Users\\MC\\.nuget\\packages\\",
-        "outputPath": "D:\\flutter_projects\\InventoryManagement\\src\\SharedKernel\\obj\\",
+        "outputPath": "D:\\flutter_projects\\InventoryManagement\\src\\SharedKernel\\SharedKernel\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\MC\\AppData\\Roaming\\NuGet\\NuGet.Config",
@@ -713,9 +713,6 @@
             "projectReferences": {
               "D:\\flutter_projects\\InventoryManagement\\src\\Modules\\Inventory\\Inventory.Domain\\Inventory.Domain.csproj": {
                 "projectPath": "D:\\flutter_projects\\InventoryManagement\\src\\Modules\\Inventory\\Inventory.Domain\\Inventory.Domain.csproj"
-              },
-              "D:\\flutter_projects\\InventoryManagement\\src\\SharedKernel\\SharedKernel.csproj": {
-                "projectPath": "D:\\flutter_projects\\InventoryManagement\\src\\SharedKernel\\SharedKernel.csproj"
               }
             }
           }

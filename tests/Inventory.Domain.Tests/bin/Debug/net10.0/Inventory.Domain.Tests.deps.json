@@ -10,7 +10,6 @@
         "dependencies": {
           "Inventory.Domain": "1.0.0",
           "Microsoft.NET.Test.Sdk": "17.11.1",
-          "SharedKernel": "1.0.0",
           "xunit": "2.9.2"
         },
         "runtime": {
