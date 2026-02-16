@@ -1,11 +1,11 @@
 using System.ComponentModel;
 using System.Text.Json.Serialization;
 
-using MechanicShop.Domain.Common.Results.Abstractions;
+using Users.Domain.Common.Results.Abstractions;
 
-namespace MechanicShop.Domain.Common.Results;
+namespace Users.Domain.Common.Results;
 
-public static class Result
+public static class ResultStatus
 {
     public static Success Success => default;
     public static Created Created => default;

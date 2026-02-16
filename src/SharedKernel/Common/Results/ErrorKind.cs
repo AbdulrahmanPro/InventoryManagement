@@ -1,4 +1,4 @@
-namespace MechanicShop.Domain.Common.Results;
+namespace Users.Domain.Common.Results;
 
 public enum ErrorKind
 {

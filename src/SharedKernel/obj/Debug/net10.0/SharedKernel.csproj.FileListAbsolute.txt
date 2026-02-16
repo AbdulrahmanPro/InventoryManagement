@@ -1,0 +1,13 @@
+D:\flutter_projects\InventoryManagement\src\SharedKernel\bin\Debug\net10.0\SharedKernel.deps.json
+D:\flutter_projects\InventoryManagement\src\SharedKernel\bin\Debug\net10.0\SharedKernel.dll
+D:\flutter_projects\InventoryManagement\src\SharedKernel\bin\Debug\net10.0\SharedKernel.pdb
+D:\flutter_projects\InventoryManagement\src\SharedKernel\obj\Debug\net10.0\SharedKernel.GeneratedMSBuildEditorConfig.editorconfig
+D:\flutter_projects\InventoryManagement\src\SharedKernel\obj\Debug\net10.0\SharedKernel.AssemblyInfoInputs.cache
+D:\flutter_projects\InventoryManagement\src\SharedKernel\obj\Debug\net10.0\SharedKernel.AssemblyInfo.cs
+D:\flutter_projects\InventoryManagement\src\SharedKernel\obj\Debug\net10.0\SharedKernel.csproj.CoreCompileInputs.cache
+D:\flutter_projects\InventoryManagement\src\SharedKernel\obj\Debug\net10.0\SharedKernel.sourcelink.json
+D:\flutter_projects\InventoryManagement\src\SharedKernel\obj\Debug\net10.0\SharedKernel.dll
+D:\flutter_projects\InventoryManagement\src\SharedKernel\obj\Debug\net10.0\refint\SharedKernel.dll
+D:\flutter_projects\InventoryManagement\src\SharedKernel\obj\Debug\net10.0\SharedKernel.pdb
+D:\flutter_projects\InventoryManagement\src\SharedKernel\obj\Debug\net10.0\ref\SharedKernel.dll
+D:\flutter_projects\InventoryManagement\src\SharedKernel\obj\Debug\net10.0\SharedKernel.csproj.AssemblyReference.cache
